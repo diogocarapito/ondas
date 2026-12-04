@@ -12,6 +12,7 @@ dist/
 
 # Briefcase
 .briefcase/
+src/*.dist-info/
 build/
 logs/
 

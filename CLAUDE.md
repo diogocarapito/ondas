@@ -23,7 +23,6 @@ Read both before each phase. Decisions and benchmark results: `docs/DECISIONS.md
 
 - Layout: `src/ondas/` (package; runtime fonts/icons in `src/ondas/resources/`), top-level
   `resources/` = Briefcase packaging icons only, `docs/` = GitHub Pages root + `docs/specs/`.
-
 - English for code, docs and UI. All user-facing strings through `self.tr()` / `QCoreApplication.translate()`.
 - Type hints everywhere. `ruff check`, `ruff format --check`, `mypy` (strict on `engine/`, `dsp/`, `midi/`)
   and `pytest` must be clean before committing.
