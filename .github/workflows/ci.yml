@@ -32,7 +32,7 @@ jobs:
             libegl1 libgl1 libxkbcommon0 libxkbcommon-x11-0 libxcb-cursor0 \
             libfontconfig1 libdbus-1-3 libglib2.0-0t64 libportaudio2 libasound2t64
 
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.12"
           enable-cache: true
