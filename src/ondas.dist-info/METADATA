@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Briefcase-Version: 0.4.7
+Name: ondas
+Formal-Name: ondas
+App-ID: io.github.diogocarapito.ondas
+Version: 0.1.0
+Home-page: https://diogocarapito.github.io/ondas
+Download-URL: https://diogocarapito.github.io/ondas
+Author: Diogo Carapito
+Summary: Low-latency audio monitor, scope, spectrum and MIDI chord viewer
