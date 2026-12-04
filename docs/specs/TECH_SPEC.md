@@ -426,7 +426,7 @@ system_runtime_requires = ["portaudio", "alsa-lib"]
 
 ## 12. CI/CD (GitHub Actions)
 
-**`ci.yml`** (push/PR): matrix `macos-14`, `windows-latest`, `ubuntu-24.04` → `uv sync` → `ruff check` → `mypy` → `pytest` (Qt tests with `QT_QPA_PLATFORM=offscreen`; audio tests use a fake engine / PortAudio null device). Plus the "engine imports no Qt" test.
+**`ci.yml`** (push/PR): matrix `macos-15` (arm64; `macos-14` is retired), `windows-latest`, `ubuntu-24.04` → `uv sync` → `ruff check` → `mypy` → `pytest` (Qt tests with `QT_QPA_PLATFORM=offscreen`; audio tests use a fake engine / PortAudio null device). Plus the "engine imports no Qt" test.
 
 **`release.yml`** (on tag `v*`):
 1. Extract the matching section from `CHANGELOG.md` → release notes (fail if missing).
